@@ -1,0 +1,79 @@
+*{
+    box-sizing: border-box;
+    margin:0;
+    padding: 0;
+}
+.thanh-dieu-huong {
+    background-color: white;
+    padding: 20px 0;
+    text-align: center; 
+}
+.logo {
+    height: 45px;
+    margin-bottom: 20px;
+}
+.menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column; 
+    gap: 15px;
+}
+.link {
+    text-decoration: none;
+    color: #2c3e50;
+    font-weight: 500;
+}
+.link-1 {
+    background-color: #f8f9fa;
+    color: #635ad9 !important;
+    padding: 8px 20px;
+    border-radius: 8px;
+    display: inline-block; 
+}
+.nguoi-dung {
+    margin-top: 20px;
+}
+.anh-dai-dien {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 2px solid #635ad9;
+    margin-bottom: 8px;
+}
+.ten-nguoi-dung {
+    display: block;
+    font-weight: 600;
+    color: #333;
+}
+.banner {
+    background-color: #635ad9;
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+.tieu-de-banner {
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+@media (min-width: 992px) {
+    .thanh-dieu-huong .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .anh-logo-rikei { margin-bottom: 0; }
+    .danh-sach-menu {
+        flex-direction: row; 
+        gap: 30px;
+    }
+    .vung-nguoi-dung {
+        margin-top: 0;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    .anh-dai-dien-tron { margin-bottom: 0; }
+}
